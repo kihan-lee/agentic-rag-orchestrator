@@ -1,0 +1,45 @@
+# Core ML/DL Libraries
+torch==2.8.0
+transformers==4.57.0
+accelerate==1.10.1
+peft==0.17.1
+trl==0.23.1
+bitsandbytes==0.48.1
+safetensors==0.6.2
+
+# Dataset & Data Processing
+datasets==4.1.1
+pandas==2.3.3
+numpy==2.3.3
+pyarrow==21.0.0
+scikit-learn
+
+# LangChain Ecosystem
+langchain-core
+langchain
+langchain-huggingface
+langchain-chroma
+
+# Vector DB
+chromadb
+
+# Configuration & Utilities
+pydantic
+PyYAML==6.0.3
+python-dotenv
+tqdm==4.67.1
+
+# GPT-4 routing baseline (optional)
+openai
+
+# Networking (for datasets/APIs)
+aiohttp==3.13.0
+requests==2.32.5
+urllib3==2.5.0
+certifi==2025.10.5
+
+# System Utilities
+psutil==7.1.0
+filelock==3.19.1
+fsspec==2025.9.0
+packaging==25.0

@@ -1,0 +1,61 @@
+dataset_config:
+  path: "google-research-datasets/natural_questions"
+  split: "train"
+  streaming: True
+  stream_size: 100_000
+
+model_settings:
+  embedding_model_id: "BAAI/bge-m3"
+  llm_model_id: "meta-llama/Meta-Llama-3.1-8B-Instruct"
+
+quantization_config:
+  load_in_4bit: True
+  bnb_4bit_compute_dtype: "float16"
+
+text_splitter_config:
+  chunk_size: 1_000
+  chunk_overlap: 100
+
+retriever_config:
+  search_kwargs:
+    k: 3
+
+rag_prompt_template: |
+  You are a helpful assistant that answers questions based on the provided context.
+
+  Instructions:
+  - Answer the question using ONLY the information from the context below
+  - Be concise and factual
+  - If the answer is not in the context, say "I cannot find this information in the provided context."
+  - Do NOT make up information
+
+  Context:
+  {context}
+
+  Question:
+  {input}
+
+  Answer:
+
+orchestrator_settings:
+  classifier_model: "google/gemma-3-1b-it"
+  adapter_output_dir: "./orchestrator_adapter_1b_10k_v2"
+
+training_settings:
+  orchestrator_model_id: "google/gemma-3-1b-it"
+  orchestrator_adapter_dir: "./orchestrator_adapter_1b_10k_v2"
+  training_data_path: "src/orchestrator/data/orchestrator_training_data_10000.csv"
+  per_device_train_batch_size: 4
+  gradient_accumulation_steps: 4
+  learning_rate: 0.0001  # 더 낮은 LR로 안정화
+  num_train_epochs: 10   # 10 epoch (체크포인트로 best 선택 가능)
+  logging_steps: 50      # 10k 데이터에 맞춰 조정
+  lora_r: 32
+  lora_alpha: 64
+  lora_dropout: 0.1      # dropout 증가로 overfitting 방지
+  warmup_steps: 200      # 10k 데이터에 맞춰 더 긴 warmup
+  save_steps: 300        # 더 자주 체크포인트 저장
+  weight_decay: 0.01     # 정규화 추가
+
+evaluation_settings:
+  judge_model_id: "meta-llama/Meta-Llama-3.1-8B-Instruct"

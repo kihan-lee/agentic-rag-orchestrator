@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.idea/
+.vscode/
+
+# data / models
+dataset/
+src/orchestrator/data/
+orchestrator_adapter*/
+checkpoint-*/
+*.pkl
+logs/
