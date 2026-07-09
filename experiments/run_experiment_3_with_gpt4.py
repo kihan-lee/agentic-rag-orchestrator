@@ -6,7 +6,7 @@ Tests all 5 routers:
 2. ReAct Agent (LLaMA-8B)
 3. Rule-based Heuristic
 4. Score-based (Complexity)
-5. AdaptiveRAG (Ours)
+5. Ours
 """
 
 import sys
@@ -45,7 +45,7 @@ def load_test_queries(num_queries: int = None):
 
 def experiment_3_routing_strategy_comparison(num_queries: int = 150):
     """
-    RQ: How does AdaptiveRAG's routing compare to other routing methods?
+    RQ: How does the system's routing compare to other routing methods?
 
     Routing methods:
     1. GPT-4 Few-shot (if available)
@@ -100,7 +100,7 @@ def experiment_3_routing_strategy_comparison(num_queries: int = 150):
     routers.append(("Score_Based", score_router))
 
     # Router 5: AdaptiveRAG
-    print("[5/5] AdaptiveRAG (Ours)...")
+    print("[5/5] Ours...")
     from src.baselines.static_baselines import AdaptiveRAGSystem
     rag = AdaptiveRAGSystem()
     rag.setup_retriever()

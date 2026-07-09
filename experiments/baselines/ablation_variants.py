@@ -279,7 +279,7 @@ class FullFineTuningVariant:
         return result
 
 
-class AdaptiveRAGFullVariant:
+class FullModelVariant:
     """AdaptiveRAG Full: Gemma-3-4B + LoRA + 10K data (Our final model)"""
 
     def __init__(self):

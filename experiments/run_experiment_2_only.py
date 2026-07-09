@@ -47,7 +47,7 @@ def experiment_2_end_to_end_comparison(num_queries: int = 150):
     3. Always SEQUENTIAL (Naive)
     4. Random Routing (Sanity check)
     5. Rule-based Adaptive
-    6. AdaptiveRAG (Ours)
+    6. Ours
     """
     print("\n" + "="*80)
     print("EXPERIMENT 2: End-to-End System Comparison")

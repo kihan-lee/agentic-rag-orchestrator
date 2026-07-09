@@ -111,7 +111,7 @@ class AdaptiveRAGSystem:
     def __init__(self, adapter_dir: str = None, use_quantization: bool = False):
         from src.settings import config
 
-        self.name = "AdaptiveRAG (Proposed)"
+        self.name = "Proposed"
 
         # Orchestrator 설정 저장 (lazy loading)
         if adapter_dir is None:

@@ -63,7 +63,7 @@ def load_test_queries(num_queries: int = None):
 
 def experiment_1_routing_accuracy(num_queries: int = 150):
     """
-    RQ: How accurate is AdaptiveRAG's routing decision?
+    RQ: How accurate is the system's routing decision?
 
     Measures:
     - Overall routing accuracy
@@ -133,7 +133,7 @@ def experiment_2_end_to_end_comparison(num_queries: int = 150):
     3. Always SEQUENTIAL (Naive)
     4. Random Routing (Sanity check)
     5. Rule-based Adaptive
-    6. AdaptiveRAG (Ours)
+    6. Ours
 
     Measures:
     - Latency
@@ -273,7 +273,7 @@ def experiment_2_end_to_end_comparison(num_queries: int = 150):
 
 def experiment_3_routing_strategy_comparison(num_queries: int = 150):
     """
-    RQ: How does AdaptiveRAG's routing compare to other routing methods?
+    RQ: How does the system's routing compare to other routing methods?
 
     Routing methods:
     1. GPT-4 Few-shot (if available)
@@ -333,7 +333,7 @@ def experiment_3_routing_strategy_comparison(num_queries: int = 150):
     routers.append(("Score_Based", score_router))
 
     # Router 5: AdaptiveRAG
-    print("[5/5] AdaptiveRAG (Ours)...")
+    print("[5/5] Ours...")
     from src.baselines.static_baselines import AdaptiveRAGSystem
     rag = AdaptiveRAGSystem()
     rag.setup_retriever()
@@ -432,7 +432,7 @@ def experiment_4_ablation_study(num_queries: int = 150):
     from baselines import (
         BaseModelVariant,
         SmallerModelVariant,
-        AdaptiveRAGFullVariant
+        FullModelVariant
     )
 
     variants = []
@@ -454,9 +454,9 @@ def experiment_4_ablation_study(num_queries: int = 150):
         print(f"  [SKIP] {e}")
 
     print("[3/3] AdaptiveRAG Full (Ours)...")
-    rag_full = AdaptiveRAGFullVariant()
-    rag_full.setup_retriever()
-    variants.append(("AdaptiveRAG_Full", rag_full))
+    full_model = FullModelVariant()
+    full_model.setup_retriever()
+    variants.append(("Full_Model", full_model))
 
     # Load queries
     test_queries_data = load_test_queries(num_queries)

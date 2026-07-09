@@ -14,7 +14,7 @@ from .ablation_variants import (
     SmallDataVariant,
     SmallerModelVariant,
     FullFineTuningVariant,
-    AdaptiveRAGFullVariant
+    FullModelVariant
 )
 
 __all__ = [
@@ -28,5 +28,5 @@ __all__ = [
     "SmallDataVariant",
     "SmallerModelVariant",
     "FullFineTuningVariant",
-    "AdaptiveRAGFullVariant"
+    "FullModelVariant"
 ]

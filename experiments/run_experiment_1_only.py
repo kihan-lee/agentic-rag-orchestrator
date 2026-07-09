@@ -45,7 +45,7 @@ def load_test_queries(num_queries: int = None):
 
 def experiment_1_routing_accuracy(num_queries: int = 150):
     """
-    RQ: How accurate is AdaptiveRAG's routing decision?
+    RQ: How accurate is the system's routing decision?
 
     Measures:
     - Overall routing accuracy

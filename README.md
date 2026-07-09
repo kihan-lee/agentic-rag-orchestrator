@@ -59,7 +59,7 @@ raw NQ data is not redistributed here.
 ## Citation
 
 ```bibtex
-@mastersthesis{lee2025thesis,
+@mastersthesis{lee2025adaptive,
   author  = {Kihan Lee},
   title   = {A Study on Lightweight Adaptive Orchestration to Optimize the
              Performance-Efficiency Trade-off in Agentic RAG},
