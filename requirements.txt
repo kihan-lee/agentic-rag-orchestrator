@@ -15,8 +15,8 @@ pyarrow==21.0.0
 scikit-learn
 
 # LangChain Ecosystem
-langchain-core
-langchain
+langchain==0.3.27
+langchain-core>=0.3,<0.4
 langchain-huggingface
 langchain-chroma
 
