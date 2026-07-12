@@ -11,13 +11,8 @@ Master's thesis (M.Eng., AI), Kookmin University, Dec 2025.
 | Metric | Value |
 |---|---|
 | Routing accuracy (fine-tuned 1B) | **98.7%** |
-| Routing accuracy (4B, same recipe) | 86.0% |
 | End-to-end latency reduction vs. all-SEQUENTIAL | ~29% |
 | Trainable parameters (QLoRA, 4-bit NF4) | 26.3M (2.61%) |
-
-Notable finding: under identical task-specific training, the 1B model
-**outperforms the 4B model by 12.7%p** on routing accuracy, suggesting
-smaller models can be preferable for narrow decision tasks.
 
 ## Architecture
 
