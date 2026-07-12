@@ -1,0 +1,151 @@
+query,label
+What are the trade-offs between football and basketball?,PARALLEL
+Compare the performance of cats and dogs,PARALLEL
+Analyze Git in comparison to SVN,PARALLEL
+How did agricultural revolution influence the development of population growth?,SEQUENTIAL
+How many iron are there?,DIRECT
+Explain the causal relationship between artificial intelligence and job automation,SEQUENTIAL
+What are the differences between React and Vue?,PARALLEL
+What are the advantages of eagles over hawks?,PARALLEL
+What is the capital city of George Orwell?,DIRECT
+What is the symbol for Sydney?,DIRECT
+What year did the European Union happen?,DIRECT
+What is the symbol for Mumbai?,DIRECT
+When was Amazon founded?,DIRECT
+What is the symbol for Amazon?,DIRECT
+What are the trade-offs between mountains and beaches?,PARALLEL
+How do football and basketball compare in terms of scalability?,PARALLEL
+Explain the sequence of events connecting the Mongol Empire and the spread of technology,SEQUENTIAL
+How did ancient Rome evolve into Western legal systems?,SEQUENTIAL
+Compare fiction and non-fiction,PARALLEL
+What are the similarities between novels and short stories?,PARALLEL
+What are the trade-offs between AWS and Google Cloud?,PARALLEL
+Describe the progression from the printing press to mass literacy,SEQUENTIAL
+What is the capital city of Albert Einstein?,DIRECT
+Compare the costs of AWS versus Azure,PARALLEL
+Compare and contrast democracy with autocracy,PARALLEL
+What is the area of George Orwell?,DIRECT
+Who invented the Eiffel Tower?,DIRECT
+Explain the causal relationship between the Industrial Revolution and modern capitalism,SEQUENTIAL
+Explain how the internet caused the information age,SEQUENTIAL
+What color is sharks?,DIRECT
+How did economic inequality transform into political instability?,SEQUENTIAL
+Compare the features of inductive and deductive reasoning,PARALLEL
+Compare the performance of Python and JavaScript,PARALLEL
+What does George Orwell mean?,DIRECT
+What is the capital city of geology?,DIRECT
+Compare the benefits of whales and dolphins,PARALLEL
+What is the definition of paper?,DIRECT
+Trace the development from colonialism to modern geopolitics,SEQUENTIAL
+Explain the chain of events from the Enlightenment to democratic revolutions,SEQUENTIAL
+What factors linked the Enlightenment to democratic revolutions?,SEQUENTIAL
+Who wrote the Eiffel Tower?,DIRECT
+Compare the features of breakfast and dinner,PARALLEL
+Describe the progression from the Black Death to social upheaval,SEQUENTIAL
+How did colonialism result in modern geopolitics?,SEQUENTIAL
+What is the capital of elephants?,DIRECT
+Who wrote WHO?,DIRECT
+Explain the sequence of events connecting agricultural revolution and population growth,SEQUENTIAL
+What are the trade-offs between MongoDB and Redis?,PARALLEL
+Explain the chain of events from ancient Rome to Western legal systems,SEQUENTIAL
+What is the definition of Tesla?,DIRECT
+What factors linked the Black Death to social upheaval?,SEQUENTIAL
+Who wrote electricity?,DIRECT
+Analyze the strengths and weaknesses of inductive and deductive reasoning,PARALLEL
+How did the Renaissance result in the Scientific Revolution?,SEQUENTIAL
+Explain how agricultural revolution caused population growth,SEQUENTIAL
+Compare football and basketball,PARALLEL
+Which is better: lions or tigers?,PARALLEL
+What are the trade-offs between cats and dogs?,PARALLEL
+Describe how ancient philosophy contributed to modern science,SEQUENTIAL
+What is the currency of NATO?,DIRECT
+What is the capital of dogs?,DIRECT
+What is the currency of Mumbai?,DIRECT
+Describe how the American Revolution contributed to French Revolution,SEQUENTIAL
+Who discovered photosynthesis?,DIRECT
+When was the wheel founded?,DIRECT
+What are the differences between inductive and deductive reasoning?,PARALLEL
+What year did the internet happen?,DIRECT
+What is the definition of Amazon?,DIRECT
+How did climate change result in ecological crises?,SEQUENTIAL
+What is the area of photosynthesis?,DIRECT
+Trace the historical path from the Mongol Empire to the spread of technology,SEQUENTIAL
+Describe how urbanization contributed to social inequality,SEQUENTIAL
+What is the capital city of machine learning?,DIRECT
+How did the Black Death transform into social upheaval?,SEQUENTIAL
+Explain the causal relationship between the Mongol Empire and the spread of technology,SEQUENTIAL
+Analyze whales in comparison to dolphins,PARALLEL
+What is the definition of Apple?,DIRECT
+Analyze React in comparison to Angular,PARALLEL
+What is the connection between the Industrial Revolution and modern capitalism in history?,SEQUENTIAL
+Compare the benefits of remote work and office work,PARALLEL
+Compare breakfast and dinner,PARALLEL
+How do React and Vue compare in terms of cost?,PARALLEL
+Analyze poetry in comparison to prose,PARALLEL
+How many the wheel are there?,DIRECT
+What are the advantages of AWS over Azure?,PARALLEL
+Trace the evolution from ancient Rome to Western legal systems,SEQUENTIAL
+What is the area of IBM?,DIRECT
+Who wrote the Industrial Revolution?,DIRECT
+Compare the performance of AWS and Azure,PARALLEL
+What are the trade-offs between AWS and Google Cloud?,PARALLEL
+What language is spoken in China?,DIRECT
+Explain the chain of events from the steam engine to the Industrial Revolution,SEQUENTIAL
+What is the formula for quantum?,DIRECT
+What is the capital city of Japan?,DIRECT
+Evaluate online learning versus classroom learning for performance,PARALLEL
+What is the connection between the French Revolution and Napoleonic Wars in history?,SEQUENTIAL
+What events connected the invention of the transistor and the digital age?,SEQUENTIAL
+Compare the benefits of nuclear and coal power,PARALLEL
+Trace the evolution from the discovery of DNA to modern genetics,SEQUENTIAL
+How did the Renaissance lead to the Scientific Revolution?,SEQUENTIAL
+How do painting and sculpture compare in terms of security?,PARALLEL
+What is the population of Brazil?,DIRECT
+Who wrote neural networks?,DIRECT
+Explain how the Renaissance caused the Scientific Revolution,SEQUENTIAL
+What were the steps that led from ancient philosophy to modern science?,SEQUENTIAL
+When did DNA die?,DIRECT
+Who wrote tigers?,DIRECT
+What is the definition of biology?,DIRECT
+Analyze the pros and cons of Python versus C++,PARALLEL
+Explain the chain of events from the Renaissance to the Scientific Revolution,SEQUENTIAL
+What is the capital of Albert Einstein?,DIRECT
+How did the Cold War transform into the fall of the Soviet Union?,SEQUENTIAL
+Which is better: Python or JavaScript?,PARALLEL
+Who discovered photosynthesis?,DIRECT
+What are the differences between whales and dolphins?,PARALLEL
+Analyze the strengths and weaknesses of AWS and Azure,PARALLEL
+Explain the causal relationship between antibiotic overuse and drug-resistant bacteria,SEQUENTIAL
+What is the currency of Facebook?,DIRECT
+How did agricultural revolution transform into population growth?,SEQUENTIAL
+Where is the Sahara Desert located?,DIRECT
+Explain the sequence of events connecting ancient Rome and Western legal systems,SEQUENTIAL
+How do remote work and office work compare in terms of scalability?,PARALLEL
+Describe the progression from antibiotic overuse to drug-resistant bacteria,SEQUENTIAL
+Analyze the strengths and weaknesses of chess and poker,PARALLEL
+Compare the features of nuclear and coal power,PARALLEL
+What distinguishes Java from C#?,PARALLEL
+What is the area of Paris?,DIRECT
+Explain how the Renaissance caused the Scientific Revolution,SEQUENTIAL
+Evaluate lions versus tigers for usability,PARALLEL
+What is the definition of the United States?,DIRECT
+Compare iPhone and Samsung,PARALLEL
+What is the definition of machine learning?,DIRECT
+What are the similarities between React and Angular?,PARALLEL
+Explain how the Silk Road caused cultural exchange,SEQUENTIAL
+Explain the sequence of events connecting globalization and cultural homogenization,SEQUENTIAL
+What is the currency of Shakespeare?,DIRECT
+Trace the development from colonialism to modern geopolitics,SEQUENTIAL
+Who discovered the Pacific Ocean?,DIRECT
+What are the similarities between Mac and Windows?,PARALLEL
+What factors linked the internet to the information age?,SEQUENTIAL
+What were the steps that led from the Scientific Revolution to the Enlightenment?,SEQUENTIAL
+What are the differences between Docker and Kubernetes?,PARALLEL
+Describe how urbanization contributed to social inequality,SEQUENTIAL
+What are the advantages of Python over JavaScript?,PARALLEL
+Analyze the strengths and weaknesses of Git and SVN,PARALLEL
+Explain the process by which the discovery of DNA led to modern genetics,SEQUENTIAL
+How did globalization result in cultural homogenization?,SEQUENTIAL
+Where is evolution located?,DIRECT
+What are the trade-offs between film and theater?,PARALLEL
+What were the steps that led from climate change to ecological crises?,SEQUENTIAL

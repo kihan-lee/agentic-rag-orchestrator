@@ -7,7 +7,8 @@ __pycache__/
 
 # data / models
 dataset/
-src/orchestrator/data/
+src/orchestrator/data/*
+!src/orchestrator/data/orchestrator_eval_data_150.csv
 orchestrator_adapter*/
 checkpoint-*/
 *.pkl
