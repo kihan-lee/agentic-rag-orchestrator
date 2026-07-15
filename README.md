@@ -4,7 +4,8 @@ A QLoRA fine-tuned **Gemma-3-1B** router that classifies user queries into
 three RAG execution strategies (DIRECT / PARALLEL / SEQUENTIAL), matching
 GPT-4 few-shot routing accuracy at a fraction of the inference cost.
 
-Master's thesis (M.Eng., AI), Kookmin University, Dec 2025.
+Master's thesis (M.Eng., AI), Kookmin University, Dec 2025 —
+[RISS record](https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=c55e3d22bc5d8d0fffe0bdc3ef48d419) (in Korean).
 
 ## Key Results
 
@@ -77,6 +78,7 @@ verbatim, so results for the released adapter are exact.
   school  = {Kookmin University},
   year    = {2025},
   month   = {12},
-  note    = {In Korean}
+  note    = {In Korean},
+  url     = {https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=c55e3d22bc5d8d0fffe0bdc3ef48d419}
 }
 ```
