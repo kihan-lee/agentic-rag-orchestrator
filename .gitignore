@@ -13,3 +13,4 @@ orchestrator_adapter*/
 checkpoint-*/
 *.pkl
 logs/
+docs/notes/

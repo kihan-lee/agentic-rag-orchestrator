@@ -4,8 +4,8 @@ A QLoRA fine-tuned **Gemma-3-1B** router that classifies user queries into
 three RAG execution strategies (DIRECT / PARALLEL / SEQUENTIAL), matching
 GPT-4 few-shot routing accuracy at a fraction of the inference cost.
 
-Master's thesis (M.Eng., AI), Kookmin University, Dec 2025 —
-[RISS record](https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=c55e3d22bc5d8d0fffe0bdc3ef48d419) (in Korean).
+Master's thesis (M.Eng., AI), Kookmin University, Dec 2025
+([RISS record](https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=c55e3d22bc5d8d0fffe0bdc3ef48d419), in Korean).
 
 ## Key Results
 
@@ -32,7 +32,7 @@ pip install -r requirements.txt
 ```
 
 Tested on a single RTX 3090 Ti (24GB). Both `google/gemma-3-1b-it` and
-`meta-llama/Meta-Llama-3.1-8B-Instruct` are gated on Hugging Face — accept
+`meta-llama/Meta-Llama-3.1-8B-Instruct` are gated on Hugging Face, so accept
 their licenses and run `huggingface-cli login` first.
 
 ## Reproduce
