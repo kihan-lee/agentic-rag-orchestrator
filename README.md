@@ -13,7 +13,18 @@ Master's thesis (M.Eng., AI), Kookmin University, Dec 2025
 |---|---|
 | Routing accuracy (fine-tuned 1B) | **98.7%** |
 | End-to-end latency reduction vs. all-SEQUENTIAL | ~29% |
-| Trainable parameters (QLoRA, 4-bit NF4) | 26.3M (2.61%) |
+| Trainable parameters (QLoRA, 4-bit NF4) | 26.1M (2.61%) |
+
+## Erratum (Dec 2026)
+
+The thesis reports 86.0% routing accuracy for the fine-tuned 4B router and
+concludes that the 1B router is more accurate (Tables 11 and 12). That number
+is wrong: the evaluation loaded the 4B adapter onto the 1B base model, so it
+measured the un-adapted 1B model. Loaded correctly, the 4B router scores
+100.0% (150/150) against 98.7% (148/150) for the 1B router, a difference of
+two queries. The claim that the smaller model routes more accurately is
+withdrawn. The 98.7% result for the 1B router is unaffected.
+Details: [docs/ERRATUM.md](docs/ERRATUM.md).
 
 ## Architecture
 
